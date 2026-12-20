@@ -5,7 +5,7 @@ type: software
 version: "1.0"
 date-released: "2026-12-20"
 license: MIT
-repository-code: "https://github.com/USERNAME/REPOSITORY"
+repository-code: "https://github.com/dahassanm-jpg/fingerprint-coral-transfer"
 authors:
   - family-names: "Hassan"
     given-names: "Dalya Awad Mohammad"
