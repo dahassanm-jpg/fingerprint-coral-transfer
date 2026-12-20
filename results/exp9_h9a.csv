@@ -1,0 +1,7 @@
+run,pipeline,condition,Δ,CI low,CI high,p,p (Holm),significant after Holm
+fvc00_db1a_to_fvc00_db2a_srcmatched3,lda,local,-1.84,-2.92,-0.88,0.0001,0.0006000000000000001,True
+fvc00_db1a_to_fvc00_db3a_srcmatched3,lda,local,2.32,1.06,3.68,0.0001,0.0006000000000000001,True
+fvc00_db2a_to_fvc00_db1a_srcmatched3,lda,local,-0.68,-1.78,0.4,0.2308,0.2788,False
+fvc00_db2a_to_fvc00_db3a_srcmatched3,lda,local,2.24,0.86,3.62,0.0002,0.0006000000000000001,True
+fvc00_db3a_to_fvc00_db1a_srcmatched3,lda,local,2.62,1.46,3.86,0.0001,0.0006000000000000001,True
+fvc00_db3a_to_fvc00_db2a_srcmatched3,lda,local,0.62,-0.22,1.46,0.1394,0.2788,False

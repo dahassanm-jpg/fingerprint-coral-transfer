@@ -1,0 +1,2 @@
+contrast,runs,Δ,CI low,CI high,p
+pca+lda: coral - direct,12,-0.64,-0.99,-0.3,0.0002

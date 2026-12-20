@@ -1,0 +1,73 @@
+{
+  "python": "3.13.18",
+  "platform": "Linux-6.6.159+-x86_64-with-glibc2.39",
+  "numpy": "2.4.6",
+  "scipy": "1.16.3",
+  "opencv": "5.1.0",
+  "scikit-learn": "1.6.1",
+  "pandas": "2.2.3",
+  "matplotlib": "3.10.0",
+  "archives_downloaded": "2026-12-13",
+  "archives": {
+    "FVC2002.zip": {
+      "bytes": 300345680,
+      "sha256": "ccff98ce6e9700f7d1249485c4f198450c17db3e27f530c024d43ce0b909b183"
+    },
+    "FVC2004.zip": {
+      "bytes": 266165358,
+      "sha256": "21bca27c7f38a98949afda242e4fd9d1ff455c7f4058cfe97e2197ac5692d9ed"
+    }
+  },
+  "image_sets": {
+    "FVC2002/DB1_A": {
+      "images": 800,
+      "dpi": 500,
+      "sha256": "387264511d844879be5d45c8bbe11d7820be80df11adaec10f0cd4cd14fe0b72"
+    },
+    "FVC2002/DB1_B": {
+      "images": 80,
+      "dpi": 500,
+      "sha256": "f42344b744213a854cd84f38b7d070663f56245654d5bebb0505bf88708c0e93"
+    },
+    "FVC2002/DB2_A": {
+      "images": 800,
+      "dpi": 569,
+      "sha256": "fe386f948f82ce3e76627da7c4611b7fdf987809caf8262b181b378a70e23080"
+    },
+    "FVC2002/DB2_B": {
+      "images": 80,
+      "dpi": 569,
+      "sha256": "b2cce4cd4986ef6b433298b2e6d16b29596e1e0029d08734560ef2511b7f3aef"
+    },
+    "FVC2002/DB3_A": {
+      "images": 800,
+      "dpi": 500,
+      "sha256": "c1b5f70d5188704104a05925c56d433f2c2dde2c385f5a80214266295a135d1a"
+    },
+    "FVC2002/DB3_B": {
+      "images": 80,
+      "dpi": 500,
+      "sha256": "0ebb3435e3348e44cd39c0aadc4f9e8dda9e8b629482f05c6125e448543f1b57"
+    },
+    "FVC2004/DB1_A": {
+      "images": 800,
+      "dpi": 500,
+      "sha256": "04b0d3a0a5ca3202ca54d2bc582ffa364aebaff2990748529589e50e25fce980"
+    },
+    "FVC2004/DB1_B": {
+      "images": 80,
+      "dpi": 500,
+      "sha256": "dc294a3a35a7ef5e74d230e1407562e9368222b5d0775073a0f7b0f37ae96602"
+    },
+    "FVC2004/DB2_A": {
+      "images": 800,
+      "dpi": 512,
+      "sha256": "c7f53f9030b06bdfd1447ad530745c143ad315f623052d84b4579fae305b1392"
+    },
+    "FVC2004/DB2_B": {
+      "images": 80,
+      "dpi": 512,
+      "sha256": "3ced53f00829047e8be7614786c44d3760ca238a2dbe66a0f51258cc9fb4e887"
+    }
+  }
+}

@@ -1,0 +1,5 @@
+run,pipeline,condition,Δ,CI low,CI high,p,p (Holm),significant after Holm
+fvc00_db2a_to_fvc00_db1a,pca,coral_a0.25,0.66,0.16,1.16,0.0118,0.0354,True
+fvc00_db2a_to_fvc00_db3a,pca,coral_a0.25,0.44,-0.2,1.08,0.1818,0.1818,False
+fvc00_db2a_to_fvc00_db1a_srcmatched3,pca,coral_a0.25,0.84,0.44,1.26,0.0001,0.0004,True
+fvc00_db2a_to_fvc00_db3a_srcmatched3,pca,coral_a0.25,0.66,0.12,1.22,0.017,0.0354,True

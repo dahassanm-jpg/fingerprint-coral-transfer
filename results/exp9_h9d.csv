@@ -1,0 +1,5 @@
+contrast,runs,Δ,CI low,CI high,p,p (Holm),significant after Holm,pooled CORAL gain at d
+lda_d16: coral - direct  minus  lda: coral - direct,12,1.68,1.11,2.24,0.0001,0.0004,True,-1.57
+pca+lda_d16: coral - direct  minus  pca+lda: coral - direct,12,0.83,0.35,1.31,0.0012,0.0012,True,0.2
+lda_d32: coral - direct  minus  lda: coral - direct,12,1.5,1.06,1.94,0.0001,0.0004,True,-1.75
+pca+lda_d32: coral - direct  minus  pca+lda: coral - direct,12,0.67,0.32,1.03,0.0001,0.0004,True,0.03
