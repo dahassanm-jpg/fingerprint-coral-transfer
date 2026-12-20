@@ -91,10 +91,10 @@ evidential status (confirmatory, planned, exploratory) of every analysis.
 | Table VI — direct transfer vs local fit | Part 13 (FVC2002), Part 14 (FVC2004), Part 16.2 (data-matched source) |
 | Table VII — standard CORAL | Part 15 |
 | Table VIII — key contrasts with 95 % CIs | Part 17.1, Part 18.6 |
-| Table IX — target-to-source alignment and whitening | Parts 13, 14 and 17.2 |
+| Table IX — target-to-source alignment and whitening | Part 13.2 (FVC2002), Part 14 (FVC2004); also in the full tables of Part 17.2 |
 | Table X — Holm correction, four families of 80 | Parts 18.7 and 18.8 |
 | Table XI — FVC2000 hypotheses H9a–H9f | Part 20.6 (protocol in 20.1) |
-| Table XII — covariance discrepancy, d′, margins | Part 17.2, Part 18.5 |
+| Table XII — covariance discrepancy, d′, margins | Part 17.2 (FVC2002 DB1 ↔ DB2, FVC2004), Part 18.6 (FVC2002 DB3 directions) |
 | Table XIII — fixed and broken probes | Part 19.4 |
 | Sensitivity (ε, 4 enrollment impressions) | Part 16.1 |
 | Fig. 2 | Part 19.3, `figures/fig1_within_database` |
