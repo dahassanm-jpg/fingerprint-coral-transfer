@@ -1,5 +1,7 @@
 # Covariance Alignment for Fingerprint Projection Transfer Across Databases
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25441622.svg)](https://doi.org/10.5281/zenodo.25441622)
+
 Code and results for the paper *Covariance Alignment for Fingerprint Projection Transfer Across Databases*
 (Department of Computer Engineering, Islamic University of Gaza).
 
