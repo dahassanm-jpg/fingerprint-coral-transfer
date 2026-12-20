@@ -1,0 +1,24 @@
+cff-version: 1.2.0
+message: "If you use this code, please cite the paper."
+title: "Covariance Alignment for Fingerprint Projection Transfer Across Databases"
+type: software
+version: "1.0"
+date-released: "2026-12-20"
+license: MIT
+repository-code: "https://github.com/USERNAME/REPOSITORY"
+authors:
+  - family-names: "Hassan"
+    given-names: "Dalya Awad Mohammad"
+    email: "dmohammadhassan@students.iugaza.edu.ps"
+    affiliation: "Department of Computer Engineering, Islamic University of Gaza"
+  - family-names: "Alhanjouri"
+    given-names: "Mohammed"
+    email: "mhanjouri@iugaza.edu.ps"
+    affiliation: "Department of Computer Engineering, Islamic University of Gaza"
+keywords:
+  - fingerprint identification
+  - domain adaptation
+  - CORAL
+  - linear discriminant analysis
+  - cross-database transfer
+  - FVC

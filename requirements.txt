@@ -1,0 +1,9 @@
+# Tested on Google Colab, Python 3.13 (exact versions also recorded in results/manifest.json).
+# Colab already provides these; install them only when running elsewhere.
+numpy==2.4.6
+scipy==1.16.3
+pandas==2.2.3
+scikit-learn==1.6.1
+matplotlib==3.10.0
+opencv-python-headless>=4.8
+# NBIS 5.0.0 (MINDTCT, BOZORTH3, CWSQ) is NIST software built by the notebook (Part 12.1); it is not a pip package.

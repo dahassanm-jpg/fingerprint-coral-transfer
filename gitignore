@@ -1,0 +1,12 @@
+# FVC databases and anything derived from their images are not redistributed
+data/
+cache/
+*.zip
+*.tif
+*.tiff
+*.bmp
+*.npz
+# NBIS build
+nbis/
+# notebook checkpoints
+.ipynb_checkpoints/
