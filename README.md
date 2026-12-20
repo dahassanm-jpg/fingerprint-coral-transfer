@@ -16,7 +16,7 @@ across acquisition databases.
 ## Contents
 
 ```
-notebook/fingerprint_projection_transfer_v5.ipynb   complete pipeline and every experiment, with saved outputs
+notebook/fingerprint_projection_transfer.ipynb      complete pipeline and every experiment, with saved outputs
 results/                                            per-split and per-probe results (CSV), manifest.json
 figures/                                            figures as PNG and PDF
 requirements.txt
