@@ -61,12 +61,12 @@
     },
     "FVC2004/DB2_A": {
       "images": 800,
-      "dpi": 512,
+      "dpi": 500,
       "sha256": "c7f53f9030b06bdfd1447ad530745c143ad315f623052d84b4579fae305b1392"
     },
     "FVC2004/DB2_B": {
       "images": 80,
-      "dpi": 512,
+      "dpi": 500,
       "sha256": "3ced53f00829047e8be7614786c44d3760ca238a2dbe66a0f51258cc9fb4e887"
     }
   }

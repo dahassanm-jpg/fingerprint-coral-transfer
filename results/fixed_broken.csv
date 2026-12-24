@@ -9,16 +9,16 @@ fvc02_db2a_to_fvc02_db1a,standard diagonal CORAL,0.86,0.34,0.52,22.1
 fvc02_db2a_to_fvc02_db1a,LDA: CORAL t→s,2.3,3.74,-1.44,20.0
 fvc02_db2a_to_fvc02_db1a,LDA: CORAL t→s α=0.25,1.08,0.6,0.48,20.0
 fvc02_db2a_to_fvc02_db1a,LDA: whitening,1.5,6.46,-4.96,20.0
-fvc04_db1a_to_fvc04_db2a,standard CORAL,4.46,4.26,0.2,35.94
-fvc04_db1a_to_fvc04_db2a,standard diagonal CORAL,1.78,0.8,0.98,35.94
-fvc04_db1a_to_fvc04_db2a,LDA: CORAL t→s,2.96,7.64,-4.68,31.16
-fvc04_db1a_to_fvc04_db2a,LDA: CORAL t→s α=0.25,1.48,1.36,0.12,31.16
-fvc04_db1a_to_fvc04_db2a,LDA: whitening,1.82,11.36,-9.54,31.16
-fvc04_db2a_to_fvc04_db1a,standard CORAL,3.96,6.06,-2.1,35.68
-fvc04_db2a_to_fvc04_db1a,standard diagonal CORAL,0.9,1.14,-0.24,35.68
-fvc04_db2a_to_fvc04_db1a,LDA: CORAL t→s,3.52,8.24,-4.72,31.98
-fvc04_db2a_to_fvc04_db1a,LDA: CORAL t→s α=0.25,1.62,1.28,0.34,31.98
-fvc04_db2a_to_fvc04_db1a,LDA: whitening,2.52,13.72,-11.2,31.98
+fvc04_db1a_to_fvc04_db2a,standard CORAL,4.86,3.58,1.28,35.1
+fvc04_db1a_to_fvc04_db2a,standard diagonal CORAL,1.7,0.74,0.96,35.1
+fvc04_db1a_to_fvc04_db2a,LDA: CORAL t→s,3.32,7.86,-4.54,30.24
+fvc04_db1a_to_fvc04_db2a,LDA: CORAL t→s α=0.25,1.78,1.5,0.28,30.24
+fvc04_db1a_to_fvc04_db2a,LDA: whitening,2.4,11.96,-9.56,30.24
+fvc04_db2a_to_fvc04_db1a,standard CORAL,4.22,5.72,-1.5,36.26
+fvc04_db2a_to_fvc04_db1a,standard diagonal CORAL,0.94,1.2,-0.26,36.26
+fvc04_db2a_to_fvc04_db1a,LDA: CORAL t→s,4.08,7.66,-3.58,32.18
+fvc04_db2a_to_fvc04_db1a,LDA: CORAL t→s α=0.25,1.64,1.38,0.26,32.18
+fvc04_db2a_to_fvc04_db1a,LDA: whitening,3.24,13.7,-10.46,32.18
 fvc02_db1a_to_fvc02_db3a,standard CORAL,3.5,3.34,0.16,34.12
 fvc02_db1a_to_fvc02_db3a,standard diagonal CORAL,0.98,1.28,-0.3,34.12
 fvc02_db1a_to_fvc02_db3a,LDA: CORAL t→s,2.6,7.64,-5.04,32.42
