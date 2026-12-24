@@ -72,8 +72,8 @@ from https://www.nist.gov/services-resources/software/nist-biometric-image-softw
 
 ## Frozen settings and pre-specification
 
-All pipeline settings were chosen on the FVC2002 B sets before any A-set result was seen (Part 10). They were not changed
-afterwards:
+All pipeline settings were chosen on the FVC2002 B sets before any A-set result was seen (Part 10). No hyperparameter was
+retuned after observing the A-set results:
 
 - FingerCode-style sector Gabor features, 640 dimensions;
 - 160 × 160 crop around the core at 500 dpi;
